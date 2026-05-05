@@ -1,0 +1,23 @@
+artifact_path: file:///Users/rishi/salary-predictor/mlruns/490916727418140385/models/m-308483168b5f479d805e2e35622089ce/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.12.10
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.8.0
+    skops_trusted_types: null
+mlflow_version: 3.11.1
+model_id: m-308483168b5f479d805e2e35622089ce
+model_size_bytes: 271451
+model_uuid: m-308483168b5f479d805e2e35622089ce
+prompts: null
+run_id: 298b65612d6e4352a205b8f38a9c857d
+utc_time_created: '2026-05-04 23:34:38.599992'

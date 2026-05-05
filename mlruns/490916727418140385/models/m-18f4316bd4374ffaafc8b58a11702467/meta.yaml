@@ -1,0 +1,10 @@
+artifact_location: file:///Users/rishi/salary-predictor/mlruns/490916727418140385/models/m-18f4316bd4374ffaafc8b58a11702467/artifacts
+creation_timestamp: 1777937602744
+experiment_id: '490916727418140385'
+last_updated_timestamp: 1777937605780
+model_id: m-18f4316bd4374ffaafc8b58a11702467
+model_type: null
+name: model
+source_run_id: ba3a864a3d65495ab414fa8eca04b935
+status: 2
+status_message: null

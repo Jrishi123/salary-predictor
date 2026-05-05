@@ -1,0 +1,14 @@
+artifact_uri: file:///Users/rishi/salary-predictor/mlruns/490916727418140385/f9f5ca5026be4b42947899c72db5a961/artifacts
+end_time: 1777935793016
+entry_point_name: ''
+experiment_id: '490916727418140385'
+lifecycle_stage: active
+run_id: f9f5ca5026be4b42947899c72db5a961
+run_name: GradientBoosting
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1777935788894
+status: 3
+tags: []
+user_id: rishi

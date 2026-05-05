@@ -1,0 +1,14 @@
+artifact_uri: file:///Users/rishi/salary-predictor/mlruns/490916727418140385/e7f13790bc244dd5aac8762158719805/artifacts
+end_time: 1777937689257
+entry_point_name: ''
+experiment_id: '490916727418140385'
+lifecycle_stage: active
+run_id: e7f13790bc244dd5aac8762158719805
+run_name: RandomForest
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1777937682605
+status: 3
+tags: []
+user_id: rishi

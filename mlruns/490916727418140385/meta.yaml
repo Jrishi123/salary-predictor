@@ -1,0 +1,8 @@
+artifact_location: file:///Users/rishi/salary-predictor/mlruns/490916727418140385
+creation_time: 1777935788699
+experiment_id: '490916727418140385'
+last_update_time: 1777935788699
+lifecycle_stage: active
+name: salary-predictor
+trace_location: null
+workspace: default

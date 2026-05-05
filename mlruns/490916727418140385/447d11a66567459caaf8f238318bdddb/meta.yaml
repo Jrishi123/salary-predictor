@@ -1,0 +1,14 @@
+artifact_uri: file:///Users/rishi/salary-predictor/mlruns/490916727418140385/447d11a66567459caaf8f238318bdddb/artifacts
+end_time: 1777935803588
+entry_point_name: ''
+experiment_id: '490916727418140385'
+lifecycle_stage: active
+run_id: 447d11a66567459caaf8f238318bdddb
+run_name: Ridge
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1777935799440
+status: 3
+tags: []
+user_id: rishi
